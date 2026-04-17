@@ -1,0 +1,90 @@
+2026-04-17 11:26:04,246 - src.core.nlp_parser - WARNING - underthesea not installed. Using basic string operations.
+2026-04-17 11:26:04,247 - src.core.nlp_parser - WARNING - sentence-transformers not available. Intent detection will use keyword matching only.
+2026-04-17 11:26:04,264 - src.core.retrieval - WARNING - sentence-transformers not installed. Semantic retrieval disabled.
+2026-04-17 11:26:04,285 - src.core.answer_generator - WARNING - groq library not installed
+2026-04-17 11:26:04,285 - src.core.answer_generator - WARNING - ollama library not installed
+2026-04-17 11:26:18,242 - src.core.nlp_parser - WARNING - underthesea not installed. Using basic string operations.
+2026-04-17 11:26:18,244 - src.core.nlp_parser - WARNING - sentence-transformers not available. Intent detection will use keyword matching only.
+2026-04-17 11:26:18,270 - src.core.retrieval - WARNING - sentence-transformers not installed. Semantic retrieval disabled.
+2026-04-17 11:26:18,275 - src.core.answer_generator - WARNING - groq library not installed
+2026-04-17 11:26:18,276 - src.core.answer_generator - WARNING - ollama library not installed
+2026-04-17 11:26:18,280 - src.core.kg_builder - INFO - Knowledge Graph initialized
+2026-04-17 11:26:49,505 - src.core.nlp_parser - WARNING - underthesea not installed. Using basic string operations.
+2026-04-17 11:26:49,507 - src.core.nlp_parser - WARNING - sentence-transformers not available. Intent detection will use keyword matching only.
+2026-04-17 11:26:49,512 - src.core.retrieval - WARNING - sentence-transformers not installed. Semantic retrieval disabled.
+2026-04-17 11:26:49,517 - src.core.answer_generator - WARNING - groq library not installed
+2026-04-17 11:26:49,519 - src.core.answer_generator - WARNING - ollama library not installed
+2026-04-17 11:26:49,622 - src.core.kg_builder - INFO - Knowledge Graph initialized
+2026-04-17 11:26:49,641 - src.core.nlp_parser - INFO - NLP Parser initialized
+2026-04-17 11:26:49,642 - src.core.query_engine - INFO - Query Engine initialized
+2026-04-17 11:26:49,643 - src.core.answer_generator - INFO - Answer Generator initialized (Groq: False, Ollama: False)
+2026-04-17 11:26:49,643 - src.core.retrieval - INFO - Hybrid Retriever initialized
+2026-04-17 11:26:49,661 - src.core.retrieval - WARNING - Keyword search error for 'nha': No module named 'pyparsing'
+2026-04-17 11:26:49,666 - src.core.retrieval - WARNING - Keyword search error for 'sang': No module named 'pyparsing'
+2026-04-17 11:26:49,673 - src.core.retrieval - WARNING - Keyword search error for 'lap?': No module named 'pyparsing'
+2026-04-17 11:26:49,674 - src.core.retrieval - INFO - Hybrid search returned 0 results
+2026-04-17 11:26:49,678 - src.core.query_engine - WARNING - Error finding entities of type Dynasty: No module named 'pyparsing'
+2026-04-17 11:26:49,679 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 11:26:49,696 - src.core.retrieval - WARNING - Keyword search error for 'tran': No module named 'pyparsing'
+2026-04-17 11:26:49,703 - src.core.retrieval - WARNING - Keyword search error for 'hung': No module named 'pyparsing'
+2026-04-17 11:26:49,708 - src.core.retrieval - WARNING - Keyword search error for 'dao': No module named 'pyparsing'
+2026-04-17 11:26:49,712 - src.core.retrieval - WARNING - Keyword search error for 'noi': No module named 'pyparsing'
+2026-04-17 11:26:49,719 - src.core.retrieval - WARNING - Keyword search error for 'tieng': No module named 'pyparsing'
+2026-04-17 11:26:49,724 - src.core.retrieval - WARNING - Keyword search error for 'voi': No module named 'pyparsing'
+2026-04-17 11:26:49,729 - src.core.retrieval - WARNING - Keyword search error for 'gi?': No module named 'pyparsing'
+2026-04-17 11:26:49,730 - src.core.retrieval - INFO - Hybrid search returned 0 results
+2026-04-17 11:26:49,831 - src.core.query_engine - WARNING - Error finding entities of type Dynasty: No module named 'pyparsing'
+2026-04-17 11:26:49,832 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 11:26:49,856 - src.core.retrieval - WARNING - Keyword search error for 'tran': No module named 'pyparsing'
+2026-04-17 11:26:49,861 - src.core.retrieval - WARNING - Keyword search error for 'bach': No module named 'pyparsing'
+2026-04-17 11:26:49,866 - src.core.retrieval - WARNING - Keyword search error for 'dang': No module named 'pyparsing'
+2026-04-17 11:26:49,871 - src.core.retrieval - WARNING - Keyword search error for 'xay': No module named 'pyparsing'
+2026-04-17 11:26:49,877 - src.core.retrieval - WARNING - Keyword search error for 'nam': No module named 'pyparsing'
+2026-04-17 11:26:49,882 - src.core.retrieval - WARNING - Keyword search error for 'nao?': No module named 'pyparsing'
+2026-04-17 11:26:49,940 - src.core.retrieval - INFO - Hybrid search returned 0 results
+2026-04-17 11:26:49,956 - src.core.query_engine - WARNING - Error finding entities of type Dynasty: No module named 'pyparsing'
+2026-04-17 11:26:49,956 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 14:17:50,275 - src.core.nlp_parser - WARNING - underthesea not installed. Using basic string operations.
+2026-04-17 14:17:50,280 - src.core.nlp_parser - WARNING - sentence-transformers not available. Intent detection will use keyword matching only.
+2026-04-17 14:17:50,331 - src.core.retrieval - WARNING - sentence-transformers not installed. Semantic retrieval disabled.
+2026-04-17 14:17:50,334 - src.core.answer_generator - WARNING - groq library not installed
+2026-04-17 14:17:50,335 - src.core.answer_generator - WARNING - ollama library not installed
+2026-04-17 14:17:50,341 - src.core.kg_builder - INFO - Knowledge Graph initialized
+2026-04-17 14:17:50,353 - src.core.nlp_parser - INFO - NLP Parser initialized
+2026-04-17 14:17:50,353 - src.core.query_engine - INFO - Query Engine initialized
+2026-04-17 14:17:50,353 - src.core.answer_generator - INFO - Answer Generator initialized (Groq: False, Ollama: False)
+2026-04-17 14:17:50,354 - src.core.retrieval - INFO - Hybrid Retriever initialized
+2026-04-17 14:17:50,370 - src.core.retrieval - WARNING - Keyword search error for 'nha': No module named 'pyparsing'
+2026-04-17 14:17:50,393 - src.core.retrieval - WARNING - Keyword search error for 'sang': No module named 'pyparsing'
+2026-04-17 14:17:50,420 - src.core.retrieval - WARNING - Keyword search error for 'lap?': No module named 'pyparsing'
+2026-04-17 14:17:50,422 - src.core.retrieval - INFO - Hybrid search returned 0 results
+2026-04-17 14:17:50,452 - src.core.query_engine - WARNING - Error finding entities of type Dynasty: No module named 'pyparsing'
+2026-04-17 14:17:50,453 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 14:18:14,270 - src.core.nlp_parser - WARNING - underthesea not installed. Using basic string operations.
+2026-04-17 14:18:14,271 - src.core.nlp_parser - WARNING - sentence-transformers not available. Intent detection will use keyword matching only.
+2026-04-17 14:18:14,274 - src.core.retrieval - WARNING - sentence-transformers not installed. Semantic retrieval disabled.
+2026-04-17 14:18:14,275 - src.core.answer_generator - WARNING - groq library not installed
+2026-04-17 14:18:14,276 - src.core.answer_generator - WARNING - ollama library not installed
+2026-04-17 14:18:14,280 - src.core.kg_builder - INFO - Knowledge Graph initialized
+2026-04-17 14:18:14,288 - src.core.nlp_parser - INFO - NLP Parser initialized
+2026-04-17 14:18:14,288 - src.core.query_engine - INFO - Query Engine initialized
+2026-04-17 14:18:14,288 - src.core.answer_generator - INFO - Answer Generator initialized (Groq: False, Ollama: False)
+2026-04-17 14:18:14,288 - src.core.retrieval - INFO - Hybrid Retriever initialized
+2026-04-17 14:18:14,297 - src.core.retrieval - WARNING - Keyword search error for 'nha': No module named 'pyparsing'
+2026-04-17 14:18:14,301 - src.core.retrieval - WARNING - Keyword search error for 'sang': No module named 'pyparsing'
+2026-04-17 14:18:14,322 - src.core.retrieval - WARNING - Keyword search error for 'lap?': No module named 'pyparsing'
+2026-04-17 14:18:14,323 - src.core.retrieval - INFO - Hybrid search returned 0 results
+2026-04-17 14:18:14,328 - src.core.query_engine - WARNING - Error finding entities of type Dynasty: No module named 'pyparsing'
+2026-04-17 14:18:14,329 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 14:34:44,290 - src.core.nlp_parser - WARNING - sentence-transformers not available. Intent detection will use keyword matching only.
+2026-04-17 14:34:44,347 - src.core.retrieval - WARNING - sentence-transformers not installed. Semantic retrieval disabled.
+2026-04-17 14:34:45,869 - __main__ - INFO - Initializing KGQA components...
+2026-04-17 14:34:45,873 - src.core.kg_builder - INFO - Knowledge Graph initialized
+2026-04-17 14:34:45,883 - src.core.nlp_parser - INFO - NLP Parser initialized
+2026-04-17 14:34:45,884 - src.core.query_engine - INFO - Query Engine initialized
+2026-04-17 14:34:45,884 - src.core.answer_generator - INFO - Answer Generator initialized (Groq: False, Ollama: False)
+2026-04-17 14:34:45,884 - src.core.retrieval - INFO - Hybrid Retriever initialized
+2026-04-17 14:35:21,929 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 14:36:44,891 - src.core.answer_generator - INFO - Using template-based answer generation
+2026-04-17 14:38:05,202 - src.core.retrieval - INFO - Hybrid search returned 2 results
+2026-04-17 14:38:05,209 - src.core.answer_generator - INFO - Using template-based answer generation

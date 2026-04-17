@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-04-17T14:35:21.934483",
+    "question": "Nhà Lý do ai sáng lập?",
+    "answer": "Được sáng lập bởi: Lý Thái Tổ.",
+    "entity": "Nhà Lý",
+    "intent": "foundedBy",
+    "confidence": 0.8,
+    "processing_time": 1.053
+  },
+  {
+    "timestamp": "2026-04-17T14:36:44.895913",
+    "question": "Trần Hưng Đạo nổi tiếng với chiến thắng nào?",
+    "answer": "Người/Sự kiện này nổi tiếng vì: Trận Bạch Đằng.",
+    "entity": "Trần Hưng Đạo",
+    "intent": "battle",
+    "confidence": 0.8,
+    "processing_time": 0.038
+  },
+  {
+    "timestamp": "2026-04-17T14:38:05.438970",
+    "question": "Hưng Đạo Vương đánh trận nào?",
+    "answer": "Thông tin liên quan: Trận Bạch Đằng.",
+    "entity": "Trần Hưng Đạo",
+    "intent": "battle",
+    "confidence": 0.8,
+    "processing_time": 0.127
+  },
+  {
+    "timestamp": "2026-04-17T14:41:10.354854",
+    "question": "Hưng Đạo Vương đánh trận nào?",
+    "answer": "Thông tin liên quan: Trận Bạch Đằng.",
+    "entity": "Trần Hưng Đạo",
+    "intent": "battle",
+    "confidence": 0.8,
+    "processing_time": 0.127
+  }
+]

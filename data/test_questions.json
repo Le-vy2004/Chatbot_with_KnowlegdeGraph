@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "question": "Nhà Lý do ai sáng lập?",
+    "expected_intent": "foundedBy",
+    "expected_entity": "Nhà Lý"
+  },
+  {
+    "id": 2,
+    "question": "Trần Hưng Đạo nổi tiếng với chiến thắng nào?",
+    "expected_intent": "famousFor",
+    "expected_entity": "Trần Hưng Đạo"
+  },
+  {
+    "id": 3,
+    "question": "Trận Bạch Đằng xảy ra năm nào?",
+    "expected_intent": "year",
+    "expected_entity": "Trận Bạch Đằng"
+  },
+  {
+    "id": 4,
+    "question": "Quang Trung nổi tiếng với gì?",
+    "expected_intent": "famousFor",
+    "expected_entity": "Quang Trung"
+  },
+  {
+    "id": 5,
+    "question": "Nhà Nguyễn được thành lập năm nào?",
+    "expected_intent": "year",
+    "expected_entity": "Nhà Nguyễn"
+  },
+  {
+    "id": 6,
+    "question": "Hồ Chí Minh nổi tiếng với sự kiện gì?",
+    "expected_intent": "famousFor",
+    "expected_entity": "Hồ Chí Minh"
+  },
+  {
+    "id": 7,
+    "question": "Lý Thái Tổ là ai?",
+    "expected_intent": "famousFor",
+    "expected_entity": "Lý Thái Tổ"
+  },
+  {
+    "id": 8,
+    "question": "Kinh đô của Nhà Lý là gì?",
+    "expected_intent": "capital",
+    "expected_entity": "Nhà Lý"
+  }
+]
